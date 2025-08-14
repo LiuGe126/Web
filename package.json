@@ -1,0 +1,29 @@
+{
+  "name": "study-abroad-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "i18next": "^25.3.4",
+    "i18next-resources-to-backend": "^1.2.1",
+    "next": "latest",
+    "next-i18next": "^15.4.2",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-i18next": "^15.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}

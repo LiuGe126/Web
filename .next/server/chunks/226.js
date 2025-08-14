@@ -1,0 +1,1 @@
+"use strict";exports.id=226,exports.ids=[226],exports.modules={3226:a=>{a.exports=JSON.parse('{"home":{"title":"留学咨询服务","description":"专业的留学咨询服务网站","projects":"项目介绍","mentors":"导师介绍","students":"优秀学员","services":"服务详情"},"navigation":{"home":"首页","projects":"项目介绍","mentors":"导师介绍","students":"优秀学员","services":"服务详情","pricing":"价格说明"}}')}};

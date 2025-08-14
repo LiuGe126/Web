@@ -1,0 +1,18 @@
+{
+  "home": {
+    "title": "Study Abroad Consulting",
+    "description": "Professional Study Abroad Consulting Services",
+    "projects": "Programs",
+    "mentors": "Mentors",
+    "students": "Alumni",
+    "services": "Services"
+  },
+  "navigation": {
+    "home": "Home",
+    "projects": "Programs",
+    "mentors": "Mentors",
+    "students": "Alumni",
+    "services": "Services",
+    "pricing": "Pricing"
+  }
+}
